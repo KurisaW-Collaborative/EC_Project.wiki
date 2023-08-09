@@ -60,11 +60,10 @@
 
 本项目基于STM32H750 ART-PI、STM32F411 Nucleo、STM32G474 Nucleo和ESP32-CAM硬件平台，设计一款具备GPS定位，多传感器实时数据采集、独立决策和控制、实时监测和报警、智能化交互界面等功能的城市巡防车。
 
-详细项目功能见下方系统整体框图（图2-1）：
+详细项目功能见下方系统整体框图：
 
-![](media/image1.png){width="5.75625in" height="2.204861111111111in"}
+![image](https://github.com/KurisaW-Collaborative/EC_Project/assets/98592772/7b91c266-fc57-4237-99d6-36ad3720581b)
 
-图2-1 系统整体框图
 
 ### 2.各模块介绍
 
